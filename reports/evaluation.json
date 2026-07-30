@@ -1,0 +1,18 @@
+{
+    "classification_metrics": {
+        "auc": {
+            "value": 0.9974490111566482,
+            "standard_deviation": "NaN"
+        },
+        "f1": {
+            "value": 0.9727437916414294,
+            "standard_deviation": "NaN"
+        },
+        "precision": {
+            "value": 0.9991704686851929
+        },
+        "recall": {
+            "value": 0.9476789929189614
+        }
+    }
+}
